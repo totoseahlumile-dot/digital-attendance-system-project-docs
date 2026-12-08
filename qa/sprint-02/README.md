@@ -3,7 +3,7 @@
 ## Sprint Information
 - QA tester: Ahlumile Totose
 - Start date: 23 November 2026
-- End date: 04 December 2026
+- End date: 08 December 2026
 - Last updated: 07 December 2026
 
 ## Sprint Goal
@@ -34,4 +34,4 @@ The latest local retest used Team 1 `49fa490` plus uncommitted working-tree chan
 ## QA Sign-off
 - Status: Pending
 - QA tester: Ahlumile Totose
-- Date: Pending
+- Date: 08 December 2026
